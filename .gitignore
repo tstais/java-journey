@@ -1,0 +1,20 @@
+# NetBeans / Ant build output (recreated every time you run the project)
+build/
+dist/
+out/
+
+# NetBeans settings that only apply to my computer
+nbproject/private/
+
+# Compiled Java files
+*.class
+*.jar
+
+# Archives (copies of code that is already here)
+*.zip
+
+# macOS system files
+.DS_Store
+
+# Projects that don't compile yet (local only, being fixed)
+_to-fix/
